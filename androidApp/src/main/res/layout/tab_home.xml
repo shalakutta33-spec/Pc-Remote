@@ -1,0 +1,140 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/sd_background">
+
+    <HorizontalScrollView
+        android:id="@+id/action_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/sd_surface"
+        android:scrollbars="none"
+        android:elevation="2dp">
+        <LinearLayout
+            android:id="@+id/action_row"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingLeft="12dp" android:paddingRight="12dp"
+            android:paddingTop="6dp" android:paddingBottom="6dp">
+                <LinearLayout android:id="@+id/action_media" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center" android:background="?android:attr/selectableItemBackgroundBorderless" android:paddingLeft="6dp" android:paddingRight="6dp" android:paddingTop="4dp" android:paddingBottom="4dp" android:layout_marginLeft="8dp" android:layout_marginRight="8dp">
+                    <ImageView android:layout_width="26dp" android:layout_height="26dp" android:src="@drawable/ic_media" android:tint="@color/sd_text_primary" />
+                    <Space android:layout_width="1dp" android:layout_height="4dp" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Media" android:textSize="11sp" android:fontFamily="sans-serif-medium" android:textColor="@color/sd_text_secondary" />
+                </LinearLayout>                <LinearLayout android:id="@+id/action_power" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center" android:background="?android:attr/selectableItemBackgroundBorderless" android:paddingLeft="6dp" android:paddingRight="6dp" android:paddingTop="4dp" android:paddingBottom="4dp" android:layout_marginLeft="8dp" android:layout_marginRight="8dp">
+                    <ImageView android:layout_width="26dp" android:layout_height="26dp" android:src="@drawable/ic_power" android:tint="@color/sd_text_primary" />
+                    <Space android:layout_width="1dp" android:layout_height="4dp" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Power" android:textSize="11sp" android:fontFamily="sans-serif-medium" android:textColor="@color/sd_text_secondary" />
+                </LinearLayout>                <LinearLayout android:id="@+id/action_web" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center" android:background="?android:attr/selectableItemBackgroundBorderless" android:paddingLeft="6dp" android:paddingRight="6dp" android:paddingTop="4dp" android:paddingBottom="4dp" android:layout_marginLeft="8dp" android:layout_marginRight="8dp">
+                    <ImageView android:layout_width="26dp" android:layout_height="26dp" android:src="@drawable/ic_web" android:tint="@color/sd_text_primary" />
+                    <Space android:layout_width="1dp" android:layout_height="4dp" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Web" android:textSize="11sp" android:fontFamily="sans-serif-medium" android:textColor="@color/sd_text_secondary" />
+                </LinearLayout>                <LinearLayout android:id="@+id/action_ppt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center" android:background="?android:attr/selectableItemBackgroundBorderless" android:paddingLeft="6dp" android:paddingRight="6dp" android:paddingTop="4dp" android:paddingBottom="4dp" android:layout_marginLeft="8dp" android:layout_marginRight="8dp">
+                    <ImageView android:layout_width="26dp" android:layout_height="26dp" android:src="@drawable/ic_ppt" android:tint="@color/sd_text_primary" />
+                    <Space android:layout_width="1dp" android:layout_height="4dp" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="PPT" android:textSize="11sp" android:fontFamily="sans-serif-medium" android:textColor="@color/sd_text_secondary" />
+                </LinearLayout>                <LinearLayout android:id="@+id/action_camera" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center" android:background="?android:attr/selectableItemBackgroundBorderless" android:paddingLeft="6dp" android:paddingRight="6dp" android:paddingTop="4dp" android:paddingBottom="4dp" android:layout_marginLeft="8dp" android:layout_marginRight="8dp">
+                    <ImageView android:layout_width="26dp" android:layout_height="26dp" android:src="@drawable/ic_camera" android:tint="@color/sd_text_primary" />
+                    <Space android:layout_width="1dp" android:layout_height="4dp" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Camera" android:textSize="11sp" android:fontFamily="sans-serif-medium" android:textColor="@color/sd_text_secondary" />
+                </LinearLayout>                <LinearLayout android:id="@+id/action_keyboard" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center" android:background="?android:attr/selectableItemBackgroundBorderless" android:paddingLeft="6dp" android:paddingRight="6dp" android:paddingTop="4dp" android:paddingBottom="4dp" android:layout_marginLeft="8dp" android:layout_marginRight="8dp">
+                    <ImageView android:layout_width="26dp" android:layout_height="26dp" android:src="@drawable/ic_keyboard" android:tint="@color/sd_text_primary" />
+                    <Space android:layout_width="1dp" android:layout_height="4dp" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Keyboard" android:textSize="11sp" android:fontFamily="sans-serif-medium" android:textColor="@color/sd_text_secondary" />
+                </LinearLayout>                <LinearLayout android:id="@+id/action_full" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center" android:background="?android:attr/selectableItemBackgroundBorderless" android:paddingLeft="6dp" android:paddingRight="6dp" android:paddingTop="4dp" android:paddingBottom="4dp" android:layout_marginLeft="8dp" android:layout_marginRight="8dp">
+                    <ImageView android:layout_width="26dp" android:layout_height="26dp" android:src="@drawable/ic_full" android:tint="@color/sd_text_primary" />
+                    <Space android:layout_width="1dp" android:layout_height="4dp" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Full" android:textSize="11sp" android:fontFamily="sans-serif-medium" android:textColor="@color/sd_text_secondary" />
+                </LinearLayout>                <LinearLayout android:id="@+id/action_more" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center" android:background="?android:attr/selectableItemBackgroundBorderless" android:paddingLeft="6dp" android:paddingRight="6dp" android:paddingTop="4dp" android:paddingBottom="4dp" android:layout_marginLeft="8dp" android:layout_marginRight="8dp">
+                    <ImageView android:layout_width="26dp" android:layout_height="26dp" android:src="@drawable/ic_more" android:tint="@color/sd_text_primary" />
+                    <Space android:layout_width="1dp" android:layout_height="4dp" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="More" android:textSize="11sp" android:fontFamily="sans-serif-medium" android:textColor="@color/sd_text_secondary" />
+                </LinearLayout>
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/sd_border" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal"
+        android:padding="16dp">
+
+        <FrameLayout
+            android:id="@+id/touchpad_card"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/bg_touchpad"
+            android:clipToOutline="true">
+            <LinearLayout
+                android:id="@+id/tp_placeholder"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="20dp">
+                <ImageView android:layout_width="64dp" android:layout_height="64dp" android:src="@drawable/ic_mouse" android:tint="@color/sd_text_muted" android:alpha="0.4" />
+                <Space android:layout_width="1dp" android:layout_height="16dp" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Professional Touchpad" android:textSize="18sp" android:fontFamily="sans-serif-medium" android:textColor="@color/sd_text_secondary" />
+                <Space android:layout_width="1dp" android:layout_height="8dp" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Tap: Click • Double-tap: Double-click • Long press: Right-click" android:gravity="center" android:textSize="12sp" android:textColor="@color/sd_text_muted" />
+            </LinearLayout>
+        </FrameLayout>
+
+        <Space android:layout_width="12dp" android:layout_height="1dp" />
+
+        <FrameLayout
+            android:id="@+id/scroll_track"
+            android:layout_width="52dp"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_scroll_track"
+            android:clipToOutline="true"
+            android:paddingTop="6dp" android:paddingBottom="6dp">
+            <FrameLayout
+                android:id="@+id/scroll_thumb"
+                android:layout_width="44dp"
+                android:layout_height="150dp"
+                android:layout_gravity="top|center_horizontal"
+                android:background="@drawable/bg_scroll_thumb"
+                android:elevation="4dp">
+                <LinearLayout
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_gravity="center" android:orientation="vertical" android:gravity="center_horizontal">
+                    <View android:layout_width="18dp" android:layout_height="3dp" android:background="@drawable/bg_thumb_dot" />
+                    <Space android:layout_width="1dp" android:layout_height="5dp" />
+                    <View android:layout_width="18dp" android:layout_height="3dp" android:background="@drawable/bg_thumb_dot" />
+                    <Space android:layout_width="1dp" android:layout_height="5dp" />
+                    <View android:layout_width="18dp" android:layout_height="3dp" android:background="@drawable/bg_thumb_dot" />
+                </LinearLayout>
+            </FrameLayout>
+        </FrameLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/pills_row"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingLeft="16dp" android:paddingRight="16dp" android:paddingBottom="12dp">
+        <TextView android:id="@+id/pill_left" android:layout_width="0dp" android:layout_height="52dp" android:layout_weight="1" android:gravity="center" android:text="Left" android:textSize="15sp" android:fontFamily="sans-serif-black" android:textColor="@color/sd_accent" android:background="@drawable/bg_pill_blue" android:layout_marginRight="6dp" />
+        <TextView android:id="@+id/pill_middle" android:layout_width="0dp" android:layout_height="52dp" android:layout_weight="1" android:gravity="center" android:text="Middle" android:textSize="15sp" android:fontFamily="sans-serif-black" android:textColor="@color/sd_success" android:background="@drawable/bg_pill_green" android:layout_marginLeft="6dp" android:layout_marginRight="6dp" />
+        <TextView android:id="@+id/pill_right" android:layout_width="0dp" android:layout_height="52dp" android:layout_weight="1" android:gravity="center" android:text="Right" android:textSize="15sp" android:fontFamily="sans-serif-black" android:textColor="@color/sd_accent" android:background="@drawable/bg_pill_blue" android:layout_marginLeft="6dp" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/btn_connect"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginLeft="16dp" android:layout_marginRight="16dp" android:layout_marginBottom="16dp"
+        android:gravity="center"
+        android:background="@drawable/bg_connect"
+        android:text="Connect to PC"
+        android:textSize="15sp" android:fontFamily="sans-serif-black" android:textColor="@color/sd_on_accent" />
+</LinearLayout>
+

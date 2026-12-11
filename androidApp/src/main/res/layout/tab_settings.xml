@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/sd_background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/btn_conn_toggle"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:gravity="center"
+            android:background="@drawable/bg_connect"
+            android:text="Connect to PC"
+            android:textSize="15sp"
+            android:fontFamily="sans-serif-black"
+            android:textColor="@color/sd_on_accent" />
+
+        <Space android:layout_width="1dp" android:layout_height="16dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_settings_card"
+            android:padding="16dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Connection Details" android:textSize="14sp" android:fontFamily="sans-serif-black" android:textColor="@color/sd_accent" />
+            <Space android:layout_width="1dp" android:layout_height="10dp" />
+            <LinearLayout android:id="@+id/rows_conn" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+        </LinearLayout>
+
+        <Space android:layout_width="1dp" android:layout_height="16dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_settings_card"
+            android:padding="16dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Preferences" android:textSize="14sp" android:fontFamily="sans-serif-black" android:textColor="@color/sd_accent" />
+            <Space android:layout_width="1dp" android:layout_height="10dp" />
+            <LinearLayout android:id="@+id/rows_prefs" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+        </LinearLayout>
+
+        <Space android:layout_width="1dp" android:layout_height="16dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_settings_card"
+            android:padding="16dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="About" android:textSize="14sp" android:fontFamily="sans-serif-black" android:textColor="@color/sd_accent" />
+            <Space android:layout_width="1dp" android:layout_height="10dp" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="PC Remote — Monect-compatible streaming clone. DDA capture, Media Foundation H.264 encode, MediaCodec decode, SendInput injection." android:textSize="12sp" android:textColor="@color/sd_text_secondary" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

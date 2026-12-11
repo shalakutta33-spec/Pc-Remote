@@ -1,0 +1,65 @@
+name: Bug report
+description: Something crashes, stalls, or shows the wrong picture
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        One issue per bug. Fill every field that applies — "it doesn't work" cannot be fixed.
+  - type: dropdown
+    id: side
+    attributes:
+      label: Which side
+      options:
+        - Windows host (pcServer)
+        - Android client (androidApp)
+        - Both / the protocol between them
+        - Build only
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Commit or build
+      description: Output of `git rev-parse --short HEAD`, or the release tag
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens
+      description: The observed behaviour, with numbers if you have them (fps, latency, resolution)
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction
+      description: Command line used, phone model, Android version, GPU, Windows version
+      value: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: |
+        Host log lines around the failure, and `adb logcat -s PCREMOTE` on the phone.
+        Strip your LAN IPs and hostnames before pasting.
+      render: text
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before posting
+      options:
+        - label: I searched the existing issues
+          required: true
+        - label: I reproduced this on the current `main`
+          required: true

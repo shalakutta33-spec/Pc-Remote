@@ -1,0 +1,47 @@
+name: Feature or roadmap item
+description: Propose behaviour, a protocol change, or claim a phase from MONECT_BUILD_SPEC.md
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        `MONECT_BUILD_SPEC.md` lists every open phase. If your idea maps to one, name it —
+        claiming a phase before starting is how two people avoid building the same thing.
+  - type: dropdown
+    id: phase
+    attributes:
+      label: Phase
+      options:
+        - Phase 0 — carrier abstraction / WebRTC
+        - Phase 1 — media path
+        - Phase 2 — Android app
+        - Phase 3 — PC side
+        - Phase 4 — operability
+        - Not on the roadmap
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What breaks or hurts today, in concrete terms
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: |
+        Which files it touches. If it changes the wire protocol, say so here — both sides
+        must change together and old clients must still be rejected cleanly.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: What you rejected and why
+  - type: checkboxes
+    id: intent
+    attributes:
+      label: Intent
+      options:
+        - label: I want to implement this myself
+        - label: I am reporting it for someone else to pick up

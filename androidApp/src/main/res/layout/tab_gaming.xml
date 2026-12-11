@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#121212">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:paddingTop="10dp"
+        android:paddingBottom="6dp">
+
+        <TextView android:id="@+id/gp_lb" android:layout_width="0dp" android:layout_height="38dp" android:layout_weight="1" android:gravity="center" android:text="LB" android:textSize="12sp" android:textColor="#FFFFFF" android:background="@drawable/bg_gp_button" android:layout_marginLeft="16dp" android:layout_marginRight="5dp" />
+        <TextView android:id="@+id/gp_lt" android:layout_width="0dp" android:layout_height="38dp" android:layout_weight="1" android:gravity="center" android:text="LT" android:textSize="12sp" android:textColor="#FFFFFF" android:background="@drawable/bg_gp_button" android:layout_marginRight="5dp" />
+        <TextView android:id="@+id/gp_select" android:layout_width="0dp" android:layout_height="38dp" android:layout_weight="1" android:gravity="center" android:text="SEL" android:textSize="12sp" android:textColor="#FFFFFF" android:background="@drawable/bg_gp_button" android:layout_marginRight="5dp" />
+        <TextView android:id="@+id/gp_start" android:layout_width="0dp" android:layout_height="38dp" android:layout_weight="1" android:gravity="center" android:text="START" android:textSize="12sp" android:textColor="#FFFFFF" android:background="@drawable/bg_gp_button" android:layout_marginRight="5dp" />
+        <TextView android:id="@+id/gp_rt" android:layout_width="0dp" android:layout_height="38dp" android:layout_weight="1" android:gravity="center" android:text="RT" android:textSize="12sp" android:textColor="#FFFFFF" android:background="@drawable/bg_gp_button" android:layout_marginRight="5dp" />
+        <TextView android:id="@+id/gp_rb" android:layout_width="0dp" android:layout_height="38dp" android:layout_weight="1" android:gravity="center" android:text="RB" android:textSize="12sp" android:textColor="#FFFFFF" android:background="@drawable/bg_gp_button" android:layout_marginRight="16dp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:paddingTop="52dp"
+        android:paddingBottom="16dp">
+
+        <!-- LEFT CLUSTER -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <FrameLayout
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:background="@drawable/bg_gp_stick"
+                android:layout_marginBottom="18dp">
+                <View android:layout_width="52dp" android:layout_height="52dp" android:layout_gravity="center" android:background="@drawable/bg_gp_stick_cap" />
+            </FrameLayout>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center">
+                <TextView android:id="@+id/gp_up" android:layout_width="62dp" android:layout_height="52dp" android:gravity="center" android:text="▲" android:textSize="18sp" android:textColor="#FFFFFF" android:background="@drawable/bg_gp_button" />
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                    <TextView android:id="@+id/gp_left" android:layout_width="62dp" android:layout_height="52dp" android:gravity="center" android:text="◀" android:textSize="18sp" android:textColor="#FFFFFF" android:background="@drawable/bg_gp_button" />
+                    <TextView android:id="@+id/gp_down" android:layout_width="62dp" android:layout_height="52dp" android:gravity="center" android:text="▼" android:textSize="18sp" android:textColor="#FFFFFF" android:background="@drawable/bg_gp_button" />
+                    <TextView android:id="@+id/gp_right" android:layout_width="62dp" android:layout_height="52dp" android:gravity="center" android:text="▶" android:textSize="18sp" android:textColor="#FFFFFF" android:background="@drawable/bg_gp_button" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- RIGHT CLUSTER -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:layout_marginBottom="18dp">
+                <TextView android:id="@+id/gp_y" android:layout_width="62dp" android:layout_height="52dp" android:gravity="center" android:text="Y" android:textSize="16sp" android:fontFamily="sans-serif-black" android:textColor="#FFFFFF" android:background="@drawable/bg_gp_button" android:layout_gravity="end" />
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                    <TextView android:id="@+id/gp_x" android:layout_width="62dp" android:layout_height="52dp" android:gravity="center" android:text="X" android:textSize="16sp" android:fontFamily="sans-serif-black" android:textColor="#FFFFFF" android:background="@drawable/bg_gp_button" />
+                    <TextView android:id="@+id/gp_b" android:layout_width="62dp" android:layout_height="52dp" android:gravity="center" android:text="B" android:textSize="16sp" android:fontFamily="sans-serif-black" android:textColor="#FFFFFF" android:background="@drawable/bg_gp_button" />
+                </LinearLayout>
+                <TextView android:id="@+id/gp_a" android:layout_width="62dp" android:layout_height="52dp" android:gravity="center" android:text="A" android:textSize="16sp" android:fontFamily="sans-serif-black" android:textColor="#FFFFFF" android:background="@drawable/bg_gp_button" android:layout_gravity="start" />
+            </LinearLayout>
+
+            <FrameLayout
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:background="@drawable/bg_gp_stick">
+                <View android:layout_width="52dp" android:layout_height="52dp" android:layout_gravity="center" android:background="@drawable/bg_gp_stick_cap" />
+            </FrameLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/gp_status"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:padding="8dp"
+        android:textSize="11sp"
+        android:textColor="#B0B3B8"
+        android:text="Gamepad: keyboard-mapped" />
+</FrameLayout>

@@ -1,0 +1,52 @@
+# ---- Gradle / Android ----
+.gradle/
+.kotlin/
+build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+*.iml
+.idea/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.jks
+*.keystore
+
+# ---- CMake / MSVC / MinGW ----
+pcServer/build/
+out/
+*.obj
+*.o
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.exe
+*.dll
+*.a
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# ---- Runtime output this project produces ----
+*.log
+*.log.err
+build_log.txt
+*.h264
+*.h265
+*.hevc
+*.mp4
+
+# ---- Editor / OS ----
+.vscode/
+Thumbs.db
+desktop.ini
+.DS_Store

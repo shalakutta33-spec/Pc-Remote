@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sd_background">#F0F4F7</color>
+    <color name="sd_surface">#FFFFFF</color>
+    <color name="sd_surface_alt">#F2F4F8</color>
+    <color name="sd_surface_high">#E9ECF1</color>
+    <color name="sd_border">#E5E7EA</color>
+    <color name="sd_border_strong">#D0D2D6</color>
+    <color name="sd_accent">#3A7BFC</color>
+    <color name="sd_accent_pressed">#275BD6</color>
+    <color name="sd_success">#33DD36</color>
+    <color name="sd_danger">#FA4B5A</color>
+    <color name="sd_warning">#F57C2C</color>
+    <color name="sd_purple">#6B4BFF</color>
+    <color name="sd_text_primary">#040B18</color>
+    <color name="sd_text_secondary">#626269</color>
+    <color name="sd_text_muted">#8A8D91</color>
+    <color name="sd_on_accent">#FFFFFF</color>
+</resources>
+

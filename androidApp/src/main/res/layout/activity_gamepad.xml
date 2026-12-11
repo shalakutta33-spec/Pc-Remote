@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1a1a2e">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="horizontal"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <Button android:id="@+id/btn_up" android:layout_width="64dp" android:layout_height="64dp" android:text="▲" />
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                <Button android:id="@+id/btn_left" android:layout_width="64dp" android:layout_height="64dp" android:text="◀" />
+                <Button android:id="@+id/btn_down" android:layout_width="64dp" android:layout_height="64dp" android:text="▼" />
+                <Button android:id="@+id/btn_right" android:layout_width="64dp" android:layout_height="64dp" android:text="▶" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:orientation="vertical">
+            <Button android:id="@+id/btn_select" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Sel" />
+            <Button android:id="@+id/btn_start" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Start" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                <Button android:id="@+id/btn_y" android:layout_width="64dp" android:layout_height="64dp" android:text="Y" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                <Button android:id="@+id/btn_x" android:layout_width="64dp" android:layout_height="64dp" android:text="X" />
+                <Button android:id="@+id/btn_b" android:layout_width="64dp" android:layout_height="64dp" android:text="B" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                <Button android:id="@+id/btn_a" android:layout_width="64dp" android:layout_height="64dp" android:text="A" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:padding="8dp">
+        <Button android:id="@+id/btn_lb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="LB" />
+        <Button android:id="@+id/btn_rb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="RB" />
+        <Button android:id="@+id/btn_exit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Exit" />
+    </LinearLayout>
+</FrameLayout>

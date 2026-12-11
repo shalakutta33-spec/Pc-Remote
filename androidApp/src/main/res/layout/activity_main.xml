@@ -1,0 +1,104 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/sd_background">
+
+    <FrameLayout
+        android:id="@+id/top_bar"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="@color/sd_surface"
+        android:elevation="2dp">
+        <ImageView
+            android:id="@+id/btn_back"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_gravity="center_vertical|start"
+            android:layout_marginStart="4dp"
+            android:padding="12dp"
+            android:src="@drawable/ic_back"
+            android:tint="@color/sd_text_primary"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:visibility="gone" />
+        <TextView
+            android:id="@+id/title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical|start"
+            android:layout_marginStart="16dp"
+            android:text="Touchpad"
+            android:textSize="20sp"
+            android:fontFamily="sans-serif-black"
+            android:textColor="@color/sd_text_primary" />
+        <ImageView
+            android:id="@+id/btn_settings"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_gravity="center_vertical|end"
+            android:layout_marginEnd="8dp"
+            android:padding="12dp"
+            android:src="@drawable/ic_settings"
+            android:tint="@color/sd_text_secondary"
+            android:background="?android:attr/selectableItemBackgroundBorderless" />
+    </FrameLayout>
+
+    <View android:id="@+id/divider_top" android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/sd_border" />
+
+    <FrameLayout
+        android:id="@+id/content"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <View android:id="@+id/divider_bottom" android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/sd_border" />
+
+    <LinearLayout
+        android:id="@+id/nav_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="@color/sd_surface"
+        android:elevation="8dp"
+        android:paddingTop="4dp"
+        android:paddingBottom="4dp">
+        <LinearLayout android:id="@+id/nav_home" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:background="?android:attr/selectableItemBackground" android:paddingTop="6dp" android:paddingBottom="6dp">
+            <FrameLayout android:id="@+id/nav_home_ind" android:layout_width="64dp" android:layout_height="32dp">
+                        <View android:id="@+id/nav_home_pill" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/bg_nav_indicator" android:visibility="invisible" />
+                <ImageView android:id="@+id/nav_home_icon" android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_home" android:tint="@color/sd_text_muted" android:layout_gravity="center" />
+            </FrameLayout>
+            <TextView android:id="@+id/nav_home_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Home" android:textSize="11sp" android:textColor="@color/sd_text_muted" android:layout_marginTop="2dp" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/nav_gaming" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:background="?android:attr/selectableItemBackground" android:paddingTop="6dp" android:paddingBottom="6dp">
+            <FrameLayout android:id="@+id/nav_gaming_ind" android:layout_width="64dp" android:layout_height="32dp">
+                        <View android:id="@+id/nav_gaming_pill" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/bg_nav_indicator" android:visibility="invisible" />
+                <ImageView android:id="@+id/nav_gaming_icon" android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_gaming" android:tint="@color/sd_text_muted" android:layout_gravity="center" />
+            </FrameLayout>
+            <TextView android:id="@+id/nav_gaming_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Gaming" android:textSize="11sp" android:textColor="@color/sd_text_muted" android:layout_marginTop="2dp" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/nav_utilities" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:background="?android:attr/selectableItemBackground" android:paddingTop="6dp" android:paddingBottom="6dp">
+            <FrameLayout android:id="@+id/nav_utilities_ind" android:layout_width="64dp" android:layout_height="32dp">
+                        <View android:id="@+id/nav_utilities_pill" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/bg_nav_indicator" android:visibility="invisible" />
+                <ImageView android:id="@+id/nav_utilities_icon" android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_apps" android:tint="@color/sd_text_muted" android:layout_gravity="center" />
+            </FrameLayout>
+            <TextView android:id="@+id/nav_utilities_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Utilities" android:textSize="11sp" android:textColor="@color/sd_text_muted" android:layout_marginTop="2dp" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/nav_files" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:background="?android:attr/selectableItemBackground" android:paddingTop="6dp" android:paddingBottom="6dp">
+            <FrameLayout android:id="@+id/nav_files_ind" android:layout_width="64dp" android:layout_height="32dp">
+                        <View android:id="@+id/nav_files_pill" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/bg_nav_indicator" android:visibility="invisible" />
+                <ImageView android:id="@+id/nav_files_icon" android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_folder" android:tint="@color/sd_text_muted" android:layout_gravity="center" />
+            </FrameLayout>
+            <TextView android:id="@+id/nav_files_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Files" android:textSize="11sp" android:textColor="@color/sd_text_muted" android:layout_marginTop="2dp" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/nav_settings" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:background="?android:attr/selectableItemBackground" android:paddingTop="6dp" android:paddingBottom="6dp">
+            <FrameLayout android:id="@+id/nav_settings_ind" android:layout_width="64dp" android:layout_height="32dp">
+                        <View android:id="@+id/nav_settings_pill" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/bg_nav_indicator" android:visibility="invisible" />
+                <ImageView android:id="@+id/nav_settings_icon" android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_settings" android:tint="@color/sd_text_muted" android:layout_gravity="center" />
+            </FrameLayout>
+            <TextView android:id="@+id/nav_settings_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Settings" android:textSize="11sp" android:textColor="@color/sd_text_muted" android:layout_marginTop="2dp" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
+
