@@ -258,8 +258,8 @@ Read `CONTRIBUTING.md` first. Two rules that cover most of it:
 - **Binaries never enter the tree.** Build output, APKs, EXEs and captures are
   git-ignored; releases carry the binaries.
 
-`MONECT_BUILD_SPEC.md` is the roadmap — Phase 0 (the carrier abstraction) is the piece
-that changes the project the most, and it is open.
+The roadmap lives in the issue tracker. Claim an issue before you start — two people
+building the same feature is the one waste this repo cannot afford.
 
 ## License
 

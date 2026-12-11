@@ -1,23 +1,24 @@
 name: Feature or roadmap item
-description: Propose behaviour, a protocol change, or claim a phase from MONECT_BUILD_SPEC.md
+description: Propose behaviour, a protocol change, or claim an open roadmap item
 labels: [enhancement]
 body:
   - type: markdown
     attributes:
       value: |
-        `MONECT_BUILD_SPEC.md` lists every open phase. If your idea maps to one, name it —
-        claiming a phase before starting is how two people avoid building the same thing.
+        Name the area and say whether you intend to build it. Claiming an item before
+        starting is how two people avoid building the same thing twice.
   - type: dropdown
-    id: phase
+    id: area
     attributes:
-      label: Phase
+      label: Area
       options:
-        - Phase 0 — carrier abstraction / WebRTC
-        - Phase 1 — media path
-        - Phase 2 — Android app
-        - Phase 3 — PC side
-        - Phase 4 — operability
-        - Not on the roadmap
+        - Transport / carrier
+        - Media path (capture, encode, decode)
+        - Android client
+        - Windows host
+        - Input and gamepad
+        - Tooling and tests
+        - Docs
   - type: textarea
     id: problem
     attributes:

@@ -89,7 +89,7 @@ Binaries are published as GitHub Releases, never as files in the tree.
 
 ## Where the work is
 
-`MONECT_BUILD_SPEC.md` is the roadmap: Phase 0 carrier abstraction → Phase 4 operability.
-Pick something from the phase that is still open, say which one in the issue, and take it.
-Phase 0 (WebRTC DataChannel transport) is the largest single piece and the one that changes
-the project the most.
+The roadmap lives in the issue tracker. Pick an open issue, say in it that you are taking
+it, then take it. The largest open piece is the carrier abstraction — a WebRTC DataChannel
+transport beside the current TCP one; `net/Transport.kt` already has the seam on the client
+side.
